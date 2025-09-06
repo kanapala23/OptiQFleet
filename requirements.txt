@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+scipy
+networkx
+geopy
+# Optimization
+ortools
+# Quantum
+qiskit
+# Web/UI
+streamlit
+folium
+branca
+# ML (optional)
+scikit-learn
+# Misc
+pydantic
+pyyaml
